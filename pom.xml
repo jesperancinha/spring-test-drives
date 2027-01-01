@@ -87,7 +87,7 @@
         <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
         <build-helper-maven-plugin.version>3.6.1</build-helper-maven-plugin.version>
         <kotlinx-serialization-json.version>1.9.0</kotlinx-serialization-json.version>
-        <cassandra-unit.version>4.3.1.0</cassandra-unit.version>
+        <cassandra-unit.version>5.4.0</cassandra-unit.version>
         <embedded-cassandra.version>5.0.3</embedded-cassandra.version>
         <java-driver-core.version>4.17.0</java-driver-core.version>
         <metrics-core.version>3.0.2</metrics-core.version>
